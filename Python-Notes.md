@@ -1,3 +1,5 @@
+[text](url)
+***
 Welcome to the Python-Notes wiki!
 
 PYTHON DAY 1 ASSIGNMENT
